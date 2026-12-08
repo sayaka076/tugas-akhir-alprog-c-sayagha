@@ -17,3 +17,4 @@ struct Pasien {
     int poli;        // 1 = Poli Umum, 2 = Poli Gigi
     int biaya;       // Biaya berobat dalam Rupiah
 };
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/8f4a7777-52e6-4f97-bb69-b2fcb3a689bf" />
