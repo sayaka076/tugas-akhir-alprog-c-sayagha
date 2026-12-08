@@ -1,7 +1,7 @@
 # Rancangan Program: Sistem Pendataan Pasien Klinik Pratama
 
 * **Nama:** Sayagha Jihad Al Haq
-* **Kelas:** [3B]
+* **Kelas:** 3A
 * **Mata Kuliah:** Algoritma dan Pemrograman C
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/655f9549-6b29-4aaf-afbe-26e4d653ea88" />
 
