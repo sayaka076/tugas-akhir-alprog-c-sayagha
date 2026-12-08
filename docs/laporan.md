@@ -1,7 +1,7 @@
 # Laporan Akhir Proyek: Sistem Pendataan Pasien Klinik Pratama
 
 * **Nama:** Sayagha Jihad Al Haq
-* **Kelas:** 3B
+* **Kelas:** 3A
 * **Mata Kuliah:** Algoritma dan Pemrograman C
 
 ---
