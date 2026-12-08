@@ -1,7 +1,7 @@
 # Usulan Masalah: Sistem Pendataan Pasien Klinik
 
 * **Nama:** Sayagha Jihad Al Haq
-* **Kelas:** 3B
+* **Kelas:** 3A
 * **Mata Kuliah:** Algoritma dan Pemrograman C
 
 ---
